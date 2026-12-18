@@ -4,6 +4,8 @@ date = "2023-07-17"
 description = "We are excited to confirm that the Gorilla web toolkit project has a new group of Core Maintainers!"
 +++
 
+*Note, 7 December 2026: this post is kept as a historical record. The Slack channel, Google Group and other contact routes mentioned below are no longer monitored. To ask a question or report a bug, use [GitHub Discussions](https://github.com/orgs/gorilla/discussions) or the issues of the relevant repository under [github.com/gorilla](https://github.com/gorilla). To report a vulnerability, use "Report a vulnerability" on the Security tab of the repository concerned. See the [Community section](/#community) of the home page.*
+
 We were going to wait until the transition was complete to make an announcement, but it seems that the cat is out of the bag...
 
 We are excited to confirm that the Gorilla web toolkit project has a new group of Core Maintainers!
